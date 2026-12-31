@@ -21,7 +21,6 @@ A clean, themeable Windows macro tool that clicks your saved screen positions in
 - Optional numbered dots showing where each position will click
 
 **Personalisation**
-- Themes: Slate, Sunset Vinyl, Houseplant, Night Garden, Violet Home, Void (OLED) and Deep Sea
 - App icon that matches your theme
 - Save and load configs, with optional auto-load on startup
 - Keep window on top
