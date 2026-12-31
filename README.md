@@ -1,29 +1,52 @@
-# 🖱️ Mouse Position Macro
+# 🖱️ Mouse Pos Macro
 
-A lightweight macro tool that automates mouse clicks and movement with customizable keybinds, hardware-level input support, and full configuration support.
+A clean, themeable Windows macro tool that clicks your saved screen positions in order, or clicks wherever your cursor is.
 
-## 🔑 Key Features
+## ✨ Features
 
-- **Move Mouse to Custom Positions:** Instantly move your mouse to predefined screen coordinates.
-- **Simulate Mouse Movement:** Optionally send movement through `SendInput` at the hardware level and bypasses game restrictions that ignore standard cursor repositioning.
-- **Hardware Input for Clicks:** All clicks (left, right, middle) are always sent via `SendInput`, making them compatible with games and applications that block simulated input.
-- **Click at Cursor:** Click at your current cursor position without moving to a predefined coordinate.
-- **Bindable Keys:** Assign hotkeys to set positions and start/stop the macro.
-- **Save & Load Configurations:** Store your macros in configuration files for easy reuse.
-- **Auto-Load on Start:** Automatically load your preferred config when the program starts.
+**Macros**
+- Save as many screen positions as you like, each with its own delay and mouse button (left, right or middle)
+- Reorder, re-capture or remove positions, or set every delay at once
+- Repeat a set number of times or run until you stop it
+- Click at cursor mode with an adjustable interval
 
-Perfect for repetitive tasks, testing, or gaming automation.
+**Game and app support**
+- Three click methods: SendInput, mouse_event and window messages
+- Adjustable click hold time
+- Optional simulated mouse movement for games that miss normal cursor repositioning
 
----
+**Control and safety**
+- Rebindable global hotkeys
+- Emergency stop by moving your mouse into a screen corner
+- Optional numbered dots showing where each position will click
 
-## ⚠️ Why my executable might get flagged by antivirus software
+**Personalisation**
+- Themes: Slate, Sunset Vinyl, Houseplant, Night Garden, Violet Home, Void (OLED) and Deep Sea
+- App icon that matches your theme
+- Save and load configs, with optional auto-load on startup
+- Keep window on top
+- Hover explanations for the main controls
 
-The executable is built using PyInstaller, which bundles the Python script into a single file. Many antivirus programs flag PyInstaller-packed executables as suspicious because similar techniques are commonly used by malware authors to obfuscate code.
 
-This is a **false positive** and does not mean the program is malicious. The source code is open, clean, and safe to review.
+## 🎮 How to use
 
-If you have concerns, you can review the source code or run the script directly using Python instead of the compiled executable.
+1. Point your mouse at a spot and press **F5** to save it.
+2. Repeat for every spot you want to click.
+3. Press **F6** to start, and **F6** again to stop.
 
----
+Configs are stored in `Documents\MousePosMacro`.
 
-📄 This project is licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/) — attribution required to **RegaMega**.
+## 🛠️ Troubleshooting
+
+If a game ignores your clicks:
+
+- Run the macro as administrator if the game runs as administrator
+- Turn on **Simulate mouse movement**
+- Increase **Click hold**
+- Try a different **Click method**
+
+Some games block macros or ban players for using them, so check the rules before you use it.
+
+## 📄 License
+
+This project is licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/). Attribution is required to **RegaMega**.
