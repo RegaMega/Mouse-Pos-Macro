@@ -27,6 +27,13 @@ A clean, themeable Windows macro tool that clicks your saved screen positions in
 - Keep window on top
 - Hover explanations for the main controls
 
+## 🎨 Themes
+
+Choose from Slate, Sunset Vinyl, Houseplant, Night Garden, Violet Home, Void (OLED) and Deep Sea. Here are my favourites:
+
+| Deep Sea | Night Garden | Void (OLED) |
+|:---:|:---:|:---:|
+| <img width="260" alt="Deep Sea theme" src="https://github.com/user-attachments/assets/d17f4354-846c-45fe-9909-ce117ffa96fb" /> | <img width="260" alt="Night Garden theme" src="https://github.com/user-attachments/assets/8a2fc839-d42a-49b2-a2d1-62be21471b82" /> | <img width="260" alt="Void (OLED) theme" src="https://github.com/user-attachments/assets/e49772f5-13a2-46ae-92cd-428a5ab8eac5" /> |
 
 ## 🎮 How to use
 
